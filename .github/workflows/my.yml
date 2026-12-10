@@ -35,5 +35,5 @@ jobs:
             --header "Authorization: ${{ secrets.QMETRY_AUTH_TOKEN }}" \
             --form 'file=@target/surefire-reports/TEST-testrunner.SampleRunnerTest.xml' \
             --form entityType=JUNIT \
-            --form testsuiteName=MilanSeleniumImportSuiteCMD \
+            --form testsuiteName=GHA_JUNIT_TESTS \
             --form automationHierarchy=2
